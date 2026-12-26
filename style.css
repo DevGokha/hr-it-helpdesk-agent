@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body {background:#f3f6f8;color:#142d3e;font-family:system-ui,sans-serif}
+button {padding:.6rem 1rem;border:1px solid #cddcdd;border-radius:999px;cursor:pointer}
+button:hover {border-color:#00796b}
+button:disabled {opacity:.55;cursor:default}
